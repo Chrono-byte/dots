@@ -16,8 +16,8 @@ Follow the repository's existing conventions first.
 
 ## Technology preferences
 
-When the repository establishes no precedent, prefer TypeScript, Tailwind, Bun, React, Convex, Better Auth, Cloudflare Workers, Oxlint, and Oxfmt. Prefer Tailwind over introducing a hand-written stylesheet.
+When the repository establishes no precedent, prefer Tailwind, Bun, React, Convex, Better Auth, Cloudflare Workers, Oxlint, and Oxfmt. Prefer Tailwind over introducing a hand-written stylesheet.
 
 ## Dotfiles
 
-Before changing dotfiles, Flux mappings, installed configuration links, or the Codex/Pi setup, read `~/.dotfiles/docs/agents/flux.md` and follow its workflow.
+Before changing dotfiles, Flux mappings, installed configuration links, or the Codex setup, read `~/.dotfiles/docs/agents/flux.md` and follow its workflow.

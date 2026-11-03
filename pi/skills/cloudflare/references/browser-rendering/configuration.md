@@ -1,1 +1,0 @@
-../../../../../skills/shared/cloudflare/references/browser-rendering/configuration.md

@@ -1,1 +1,0 @@
-../../../../skills/shared/interrogate/references/lead-judgment.md

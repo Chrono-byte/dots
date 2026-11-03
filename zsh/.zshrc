@@ -35,5 +35,3 @@ if [[ -r "$HOME/.zshrc.secrets" ]]; then
 fi
 
 case ":${PATH}:" in *:"$HOME/.local/bin":*) ;; *) export PATH="$HOME/.local/bin:$PATH" ;; esac
-
-export PATH="/home/chrono/.pi/agent/bin:$PATH"

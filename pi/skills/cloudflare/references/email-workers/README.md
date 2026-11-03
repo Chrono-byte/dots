@@ -1,1 +1,0 @@
-../../../../../skills/shared/cloudflare/references/email-workers/README.md

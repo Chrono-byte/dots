@@ -1,1 +1,0 @@
-../../../../../skills/shared/cloudflare/references/spectrum/api.md

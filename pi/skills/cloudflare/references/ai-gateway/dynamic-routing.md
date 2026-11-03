@@ -1,1 +1,0 @@
-../../../../../skills/shared/cloudflare/references/ai-gateway/dynamic-routing.md

@@ -28,8 +28,6 @@ desktop.ini
 
 /codex/skills/.system/
 
-!/codex/skills/poteto-mode/scripts/node_modules
-!/pi/skills/poteto-mode/scripts/node_modules
 
 /.zshrc.secrets
 /zsh/.zshrc.secrets

@@ -1,1 +1,0 @@
-../../../../../skills/shared/cloudflare/references/network-interconnect/api.md

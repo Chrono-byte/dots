@@ -1,1 +1,0 @@
-../../../../../skills/shared/cloudflare/references/graphql-api/configuration.md

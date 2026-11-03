@@ -1,1 +1,0 @@
-../../../../../skills/shared/cloudflare/references/pages-functions/README.md

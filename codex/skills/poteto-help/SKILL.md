@@ -42,7 +42,7 @@ Installing changes nothing until the user invokes a skill. Only `$setup-pstack` 
 
 If cost is the worry, say where the tokens go and how to spend fewer. pstack spends extra tokens on subagents and review panels. Rerun `$setup-pstack` and pick a smaller budget or cheaper models. A role set to `auto` or `inherit-parent` runs on the chat's model, which saves tokens when the chat runs on Auto or a cheaper model. A shorter panel list runs fewer subagents, one for each entry. Save `$poteto-mode` for work that needs rigor.
 
-This installation adapts pstack for Codex. Use its native delegation tools and model configuration path. Cursor Custom Modes and `/loop` are not portable; use a supported scheduling feature only when the harness provides one.
+This installation adapts pstack for Codex. Use its native delegation tools and model configuration path. Use a supported scheduling feature only when the harness provides one.
 
 ## Start a task with `$poteto-mode`
 
@@ -97,7 +97,6 @@ Close calls:
 
 Not in pstack:
 
-- `/loop` and `/create-skill` are upstream Cursor features. Use supported scheduling tools and the installed skill-authoring conventions in this harness.
 
 ## Playbooks and principles
 

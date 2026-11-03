@@ -1,1 +1,0 @@
-../../../../../skills/shared/cloudflare/references/tail-workers/patterns.md

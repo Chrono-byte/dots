@@ -1,1 +1,0 @@
-../../../../../skills/shared/cloudflare/references/smart-placement/api.md

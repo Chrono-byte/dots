@@ -1,1 +1,0 @@
-../../../../../skills/shared/cloudflare/references/c3/README.md

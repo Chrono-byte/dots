@@ -1,1 +1,0 @@
-../../../../../skills/shared/why/references/sources/incident-postmortem.md

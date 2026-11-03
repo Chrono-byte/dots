@@ -1,1 +1,0 @@
-../../../../../skills/shared/cloudflare/references/network-interconnect/patterns.md

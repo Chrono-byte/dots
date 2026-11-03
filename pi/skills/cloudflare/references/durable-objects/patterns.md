@@ -1,1 +1,0 @@
-../../../../../skills/shared/cloudflare/references/durable-objects/patterns.md

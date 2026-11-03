@@ -1,1 +1,0 @@
-../../../../../skills/shared/cloudflare/references/workers-playground/configuration.md

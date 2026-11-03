@@ -1,1 +1,0 @@
-../../../../../skills/shared/cloudflare/references/api/configuration.md

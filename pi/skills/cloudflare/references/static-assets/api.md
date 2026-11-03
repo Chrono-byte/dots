@@ -1,1 +1,0 @@
-../../../../../skills/shared/cloudflare/references/static-assets/api.md

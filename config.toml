@@ -87,9 +87,6 @@ files = [
 ]
 folders = [{ repo = "codex/skills", dest = ".codex/skills" }]
 
-[tools."pi/agent"]
-folders = [{ repo = "pi/agent", dest = ".pi/agent" }]
-
 [tools.niri]
 folders = [{ repo = "niri", dest = ".config/niri" }]
 files = [

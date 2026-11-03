@@ -1,1 +1,0 @@
-../../../../skills/shared/why/references/investigator-prompt.md

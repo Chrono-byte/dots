@@ -1,11 +1,10 @@
 {
   "repository": "https://github.com/mattpocock/skills",
-  "commit": "49dd158d1076134a641b33efb035946536778336",
-  "version": "1.3.1",
-  "previous_commit": "24fe0ef7737efae15c87225755e9f6f5965e4888",
+  "commit": "4ae2317ddb22b046e26455e4f9c9b3aaaf62212d",
+  "version": "1.3.2",
+  "previous_commit": "49dd158d1076134a641b33efb035946536778336",
   "harnesses": [
-    "codex",
-    "pi"
+    "codex"
   ],
-  "notes": "Preserve harness invocation policies, the custom TDD workflow, and the pstack teach variant. Update installed skills; omit uninstalled beta skills."
+  "notes": "Installed skills copied directly from upstream; pstack owns overlapping skills."
 }

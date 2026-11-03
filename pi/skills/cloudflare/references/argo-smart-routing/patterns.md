@@ -1,1 +1,0 @@
-../../../../../skills/shared/cloudflare/references/argo-smart-routing/patterns.md

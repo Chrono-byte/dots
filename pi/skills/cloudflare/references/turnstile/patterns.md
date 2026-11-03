@@ -1,1 +1,0 @@
-../../../../../skills/shared/cloudflare/references/turnstile/patterns.md

@@ -1,1 +1,0 @@
-../../../../../skills/shared/cloudflare/references/workers-for-platforms/api.md

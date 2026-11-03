@@ -1,1 +1,0 @@
-../../../../../skills/shared/cloudflare/references/ai-search/patterns.md

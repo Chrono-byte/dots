@@ -1,1 +1,0 @@
-../../../../../skills/shared/create-verification-skill/references/feature-map-example/README.md

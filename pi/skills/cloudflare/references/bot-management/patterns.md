@@ -1,1 +1,0 @@
-../../../../../skills/shared/cloudflare/references/bot-management/patterns.md

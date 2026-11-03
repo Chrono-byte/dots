@@ -1,1 +1,0 @@
-../../../../../skills/shared/poteto-mode/scripts/watch-pr/github.ts

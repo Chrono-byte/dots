@@ -1,6 +1,6 @@
 # Flux dotfiles workflow
 
-Read this document before changing dotfiles mappings, importing live configuration, applying links, or modifying the Codex/Pi setup.
+Read this document before changing dotfiles mappings, importing live configuration, applying links, or modifying the Codex setup.
 
 Flux manages configuration stored in `~/.dotfiles` and links it into application paths. Its configuration is `~/.dotfiles/config.toml`; target this repository explicitly with:
 
@@ -69,7 +69,7 @@ Without `--from-repo`, `flux add` imports the supplied live source. Preserve exi
 
 A folder mapping owns the whole mapped directory. Account for destination-only content before replacing one. Codex's `.system` directory is local and ignored; keep it out of repository mappings.
 
-## Codex and Pi layout
+## Codex layout
 
 Codex has platform-specific sources:
 
@@ -78,21 +78,7 @@ Codex has platform-specific sources:
 
 Flux links the matching source to `~/.codex/config.toml`. Keep application paths, plugin versions, computer-use settings, and OS-specific MCP configuration in the corresponding platform file. Apply portable preferences to both. The desktop app may alter its linked source, so inspect its diff rather than copying one platform file over the other.
 
-Skills have a shared store and harness-specific views:
-
-```text
-skills/shared/   shared implementations and references
-codex/skills/    Codex view, linked from ~/.codex/skills
-pi/skills/       Pi view, exposed through the Pi setup
-```
-
-Identical skills link to `skills/shared`. Harness-specific entrypoints stay in the appropriate view while common files remain shared. Check `readlink` before editing. Preserve each harness's invocation rules, delegation tools, and model configuration.
-
-Pi's setup is the `pi/agent` Git submodule. `~/.pi/agent` links to it, and its tracked `skills` link resolves to the Pi skills view. Pi credentials, sessions, settings, and dependencies are local ignored state; preserve them when replacing an installation.
-
-For a fresh setup, initialize the submodule, preview and apply Flux, then run `bun install --frozen-lockfile` in `~/.pi/agent`. To update the pinned setup, commit and push changes inside `pi/agent` first, then commit the new submodule pointer in the parent dotfiles repository.
-
-The poteto-mode helpers keep generated dependencies under `skills/shared/poteto-mode/scripts`. Install them there with `bun install --frozen-lockfile`; keep `node_modules` out of Git.
+Codex skills are stored in `codex/skills/`, with some implementations linked to `skills/shared/`. Check `readlink` before editing a skill.
 
 ## Committing and publishing
 
