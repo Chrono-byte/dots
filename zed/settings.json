@@ -128,6 +128,7 @@
       "model": "gpt-6-luna",
       "enable_thinking": true
     },
+    "commit_message_instructions": "You write concise git commit messages.\nReturn the commit message as plain text, with the subject on the first line and an optional body after a blank line.\nRules:\n- subject must be imperative, <= 72 chars, and no trailing period\n- body can be omitted or consist of short bullet points\n- capture the primary user-visible or developer-visible change",
     "commit_message_model": {
       "provider": "zed.dev",
       "model": "gpt-6-luna",

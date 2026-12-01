@@ -37,6 +37,390 @@ files = [
   { repo = "fonts/IBMPlexSans.ttf", dest = "Library/Fonts/IBMPlexSans.ttf", conditions = { os = [
     "darwin",
   ] } },
+  { repo = "fonts/Aptos-Black-Italic.ttf", dest = ".local/share/fonts/Aptos-Black-Italic.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/Aptos-Black.ttf", dest = ".local/share/fonts/Aptos-Black.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/Aptos-Bold-Italic.ttf", dest = ".local/share/fonts/Aptos-Bold-Italic.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/Aptos-Bold.ttf", dest = ".local/share/fonts/Aptos-Bold.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/Aptos-Display-Bold-Italic.ttf", dest = ".local/share/fonts/Aptos-Display-Bold-Italic.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/Aptos-Display-Bold.ttf", dest = ".local/share/fonts/Aptos-Display-Bold.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/Aptos-Display-Italic.ttf", dest = ".local/share/fonts/Aptos-Display-Italic.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/Aptos-Display.ttf", dest = ".local/share/fonts/Aptos-Display.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/Aptos-ExtraBold-Italic.ttf", dest = ".local/share/fonts/Aptos-ExtraBold-Italic.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/Aptos-ExtraBold.ttf", dest = ".local/share/fonts/Aptos-ExtraBold.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/Aptos-Italic.ttf", dest = ".local/share/fonts/Aptos-Italic.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/Aptos-Light-Italic.ttf", dest = ".local/share/fonts/Aptos-Light-Italic.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/Aptos-Light.ttf", dest = ".local/share/fonts/Aptos-Light.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/Aptos-Mono-Bold-Italic.ttf", dest = ".local/share/fonts/Aptos-Mono-Bold-Italic.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/Aptos-Mono-Bold.ttf", dest = ".local/share/fonts/Aptos-Mono-Bold.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/Aptos-Mono-Italic.ttf", dest = ".local/share/fonts/Aptos-Mono-Italic.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/Aptos-Mono.ttf", dest = ".local/share/fonts/Aptos-Mono.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/Aptos-Narrow-Bold-Italic.ttf", dest = ".local/share/fonts/Aptos-Narrow-Bold-Italic.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/Aptos-Narrow-Bold.ttf", dest = ".local/share/fonts/Aptos-Narrow-Bold.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/Aptos-Narrow-Italic.ttf", dest = ".local/share/fonts/Aptos-Narrow-Italic.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/Aptos-Narrow.ttf", dest = ".local/share/fonts/Aptos-Narrow.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/Aptos-SemiBold-Italic.ttf", dest = ".local/share/fonts/Aptos-SemiBold-Italic.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/Aptos-SemiBold.ttf", dest = ".local/share/fonts/Aptos-SemiBold.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/Aptos-Serif-Bold-Italic.ttf", dest = ".local/share/fonts/Aptos-Serif-Bold-Italic.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/Aptos-Serif-Bold.ttf", dest = ".local/share/fonts/Aptos-Serif-Bold.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/Aptos-Serif-Italic.ttf", dest = ".local/share/fonts/Aptos-Serif-Italic.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/Aptos-Serif.ttf", dest = ".local/share/fonts/Aptos-Serif.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/Aptos.ttf", dest = ".local/share/fonts/Aptos.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/arial.ttf", dest = ".local/share/fonts/arial.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/arialbd.ttf", dest = ".local/share/fonts/arialbd.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/arialbi.ttf", dest = ".local/share/fonts/arialbi.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/ariali.ttf", dest = ".local/share/fonts/ariali.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/calibri.ttf", dest = ".local/share/fonts/calibri.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/calibrib.ttf", dest = ".local/share/fonts/calibrib.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/calibrii.ttf", dest = ".local/share/fonts/calibrii.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/calibriz.ttf", dest = ".local/share/fonts/calibriz.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/cambria.ttc", dest = ".local/share/fonts/cambria.ttc", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/cambriab.ttf", dest = ".local/share/fonts/cambriab.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/cambriai.ttf", dest = ".local/share/fonts/cambriai.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/cambriaz.ttf", dest = ".local/share/fonts/cambriaz.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/candara.ttf", dest = ".local/share/fonts/candara.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/candarab.ttf", dest = ".local/share/fonts/candarab.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/candarai.ttf", dest = ".local/share/fonts/candarai.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/candaraz.ttf", dest = ".local/share/fonts/candaraz.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/consola.ttf", dest = ".local/share/fonts/consola.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/consolab.ttf", dest = ".local/share/fonts/consolab.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/consolai.ttf", dest = ".local/share/fonts/consolai.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/consolaz.ttf", dest = ".local/share/fonts/consolaz.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/constan.ttf", dest = ".local/share/fonts/constan.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/constanb.ttf", dest = ".local/share/fonts/constanb.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/constani.ttf", dest = ".local/share/fonts/constani.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/constanz.ttf", dest = ".local/share/fonts/constanz.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/corbel.ttf", dest = ".local/share/fonts/corbel.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/corbelb.ttf", dest = ".local/share/fonts/corbelb.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/corbeli.ttf", dest = ".local/share/fonts/corbeli.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/corbelz.ttf", dest = ".local/share/fonts/corbelz.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/cour.ttf", dest = ".local/share/fonts/cour.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/courbd.ttf", dest = ".local/share/fonts/courbd.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/courbi.ttf", dest = ".local/share/fonts/courbi.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/couri.ttf", dest = ".local/share/fonts/couri.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/times.ttf", dest = ".local/share/fonts/times.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/timesbd.ttf", dest = ".local/share/fonts/timesbd.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/timesbi.ttf", dest = ".local/share/fonts/timesbi.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/timesi.ttf", dest = ".local/share/fonts/timesi.ttf", conditions = { os = [
+    "linux",
+  ] } },
+  { repo = "fonts/Aptos-Black-Italic.ttf", dest = "Library/Fonts/Aptos-Black-Italic.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/Aptos-Black.ttf", dest = "Library/Fonts/Aptos-Black.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/Aptos-Bold-Italic.ttf", dest = "Library/Fonts/Aptos-Bold-Italic.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/Aptos-Bold.ttf", dest = "Library/Fonts/Aptos-Bold.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/Aptos-Display-Bold-Italic.ttf", dest = "Library/Fonts/Aptos-Display-Bold-Italic.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/Aptos-Display-Bold.ttf", dest = "Library/Fonts/Aptos-Display-Bold.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/Aptos-Display-Italic.ttf", dest = "Library/Fonts/Aptos-Display-Italic.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/Aptos-Display.ttf", dest = "Library/Fonts/Aptos-Display.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/Aptos-ExtraBold-Italic.ttf", dest = "Library/Fonts/Aptos-ExtraBold-Italic.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/Aptos-ExtraBold.ttf", dest = "Library/Fonts/Aptos-ExtraBold.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/Aptos-Italic.ttf", dest = "Library/Fonts/Aptos-Italic.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/Aptos-Light-Italic.ttf", dest = "Library/Fonts/Aptos-Light-Italic.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/Aptos-Light.ttf", dest = "Library/Fonts/Aptos-Light.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/Aptos-Mono-Bold-Italic.ttf", dest = "Library/Fonts/Aptos-Mono-Bold-Italic.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/Aptos-Mono-Bold.ttf", dest = "Library/Fonts/Aptos-Mono-Bold.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/Aptos-Mono-Italic.ttf", dest = "Library/Fonts/Aptos-Mono-Italic.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/Aptos-Mono.ttf", dest = "Library/Fonts/Aptos-Mono.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/Aptos-Narrow-Bold-Italic.ttf", dest = "Library/Fonts/Aptos-Narrow-Bold-Italic.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/Aptos-Narrow-Bold.ttf", dest = "Library/Fonts/Aptos-Narrow-Bold.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/Aptos-Narrow-Italic.ttf", dest = "Library/Fonts/Aptos-Narrow-Italic.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/Aptos-Narrow.ttf", dest = "Library/Fonts/Aptos-Narrow.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/Aptos-SemiBold-Italic.ttf", dest = "Library/Fonts/Aptos-SemiBold-Italic.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/Aptos-SemiBold.ttf", dest = "Library/Fonts/Aptos-SemiBold.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/Aptos-Serif-Bold-Italic.ttf", dest = "Library/Fonts/Aptos-Serif-Bold-Italic.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/Aptos-Serif-Bold.ttf", dest = "Library/Fonts/Aptos-Serif-Bold.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/Aptos-Serif-Italic.ttf", dest = "Library/Fonts/Aptos-Serif-Italic.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/Aptos-Serif.ttf", dest = "Library/Fonts/Aptos-Serif.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/Aptos.ttf", dest = "Library/Fonts/Aptos.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/arial.ttf", dest = "Library/Fonts/arial.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/arialbd.ttf", dest = "Library/Fonts/arialbd.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/arialbi.ttf", dest = "Library/Fonts/arialbi.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/ariali.ttf", dest = "Library/Fonts/ariali.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/calibri.ttf", dest = "Library/Fonts/calibri.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/calibrib.ttf", dest = "Library/Fonts/calibrib.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/calibrii.ttf", dest = "Library/Fonts/calibrii.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/calibriz.ttf", dest = "Library/Fonts/calibriz.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/cambria.ttc", dest = "Library/Fonts/cambria.ttc", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/cambriab.ttf", dest = "Library/Fonts/cambriab.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/cambriai.ttf", dest = "Library/Fonts/cambriai.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/cambriaz.ttf", dest = "Library/Fonts/cambriaz.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/candara.ttf", dest = "Library/Fonts/candara.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/candarab.ttf", dest = "Library/Fonts/candarab.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/candarai.ttf", dest = "Library/Fonts/candarai.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/candaraz.ttf", dest = "Library/Fonts/candaraz.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/consola.ttf", dest = "Library/Fonts/consola.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/consolab.ttf", dest = "Library/Fonts/consolab.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/consolai.ttf", dest = "Library/Fonts/consolai.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/consolaz.ttf", dest = "Library/Fonts/consolaz.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/constan.ttf", dest = "Library/Fonts/constan.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/constanb.ttf", dest = "Library/Fonts/constanb.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/constani.ttf", dest = "Library/Fonts/constani.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/constanz.ttf", dest = "Library/Fonts/constanz.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/corbel.ttf", dest = "Library/Fonts/corbel.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/corbelb.ttf", dest = "Library/Fonts/corbelb.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/corbeli.ttf", dest = "Library/Fonts/corbeli.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/corbelz.ttf", dest = "Library/Fonts/corbelz.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/cour.ttf", dest = "Library/Fonts/cour.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/courbd.ttf", dest = "Library/Fonts/courbd.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/courbi.ttf", dest = "Library/Fonts/courbi.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/couri.ttf", dest = "Library/Fonts/couri.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/times.ttf", dest = "Library/Fonts/times.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/timesbd.ttf", dest = "Library/Fonts/timesbd.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/timesbi.ttf", dest = "Library/Fonts/timesbi.ttf", conditions = { os = [
+    "darwin",
+  ] } },
+  { repo = "fonts/timesi.ttf", dest = "Library/Fonts/timesi.ttf", conditions = { os = [
+    "darwin",
+  ] } },
 ]
 
 [tools.waybar]
