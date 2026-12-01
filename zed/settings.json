@@ -94,6 +94,7 @@
   },
   "vim_mode": false,
   "git_panel": {
+    "group_by": "status",
     "dock": "left",
     "tree_view": true,
   },
