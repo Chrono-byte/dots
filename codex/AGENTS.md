@@ -11,7 +11,7 @@ Follow the repository's existing conventions first.
 
 - Use pnpm when the repository already uses it; otherwise use Bun.
 - Run the repository's relevant check, format, lint, and typecheck commands before finishing. If none exist, report that.
-- Run builds and development servers only when requested.
+- Run builds when needed to complete or verify the requested work. Start development servers only when requested.
 - Put editor configuration in `.zed/`.
 
 ## Technology preferences
