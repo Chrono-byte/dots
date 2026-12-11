@@ -1,22 +1,17 @@
 # Project defaults
 
-Follow the repository's existing conventions first.
+Follow the repository's conventions. Choose the implementation that meets the user's goals, constraints, and acceptance criteria. Challenge assumptions when evidence points elsewhere. Investigate failures and try other approaches within scope.
 
-## TypeScript
+## Engineering preferences
 
-- Install dependencies through the project's package manager.
-- Prefer inferred types and type-safe narrowing over explicit return types or `as any`.
-
-## Tooling
-
-- Use pnpm when the repository already uses it; otherwise use Bun.
-- Run the repository's relevant check, format, lint, and typecheck commands before finishing. If none exist, report that.
-- Run builds when needed to complete or verify the requested work. Start development servers only when requested.
+- Use the project's package manager for dependencies. Keep pnpm where established and default to Bun otherwise.
+- In TypeScript, prefer inference and type-safe narrowing over explicit return types or `as any`.
+- Where the project has no precedent, prefer React, Tailwind for styling, Convex, Better Auth, Cloudflare Workers, Oxlint, and Oxfmt.
 - Put editor configuration in `.zed/`.
 
-## Technology preferences
+## Verification
 
-When the repository establishes no precedent, prefer Tailwind, Bun, React, Convex, Better Auth, Cloudflare Workers, Oxlint, and Oxfmt. Prefer Tailwind over introducing a hand-written stylesheet.
+Verify the requested behavior. Run relevant repository checks, including tests, formatting, linting, and type checking. Build when needed. Report any failures or gaps, including when no checks exist. Start development servers only when requested.
 
 ## Dotfiles
 
