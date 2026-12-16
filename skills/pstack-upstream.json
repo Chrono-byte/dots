@@ -1,9 +1,9 @@
 {
   "repository": "https://github.com/cursor/plugins",
   "path": "pstack",
-  "commit": "eb55343ae3a4756eb49fee9367d1e870992414b4",
-  "version": "0.15.50",
-  "previous_commit": "ae5650febf4320793844c12c4adaa937f417f8da",
+  "commit": "7ec19946f5c1ff5b82155f0b52f60f3c57781abe",
+  "version": "0.15.51",
+  "previous_commit": "eb55343ae3a4756eb49fee9367d1e870992414b4",
   "harnesses": [
     "codex"
   ],
