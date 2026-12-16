@@ -1,6 +1,6 @@
 #:schema https://raw.githubusercontent.com/openai/codex/refs/heads/main/codex-rs/core/config.schema.json
 
-model = "gpt-6.1-sol"
+model = "gpt-6.3-astra"
 model_reasoning_effort = "low"
 personality = "pragmatic"
 service_tier = "default"
@@ -100,11 +100,14 @@ NODE_REPL_INSTRUCTIONS_USE_CASE_BROWSER = ""
 NODE_REPL_INSTRUCTIONS_USE_CASE_CHROME = ""
 NODE_REPL_INSTRUCTIONS_USE_CASE_COMPUTER_USE = ""
 BROWSER_USE_CODEX_APP_BUILD_FLAVOR = "prod"
-BROWSER_USE_CODEX_APP_VERSION = "26.1120.41243"
-NODE_REPL_TRUSTED_SERVICES = '{"browser":"/Users/chrono/.codex/plugins/cache/openai-bundled/browser/26.1120.41243/scripts/browser-service.mjs","sky":"@oai/sky/service"}'
+BROWSER_USE_CODEX_APP_VERSION = "26.1212.21740"
+NODE_REPL_TRUSTED_SERVICES = '{"browser":"/Users/chrono/.codex/plugins/cache/openai-bundled/browser/26.1212.21740/scripts/browser-service.mjs","sky":"@oai/sky/service"}'
 SKY_CUA_SERVICE_PATH = "/Users/chrono/.codex/computer-use/Codex Computer Use.app"
 CODEX_CLI_PATH = "/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS/codex"
 NODE_REPL_LAZY_TRUSTED_WORKER = "0"
+SKY_ENABLE_AUDIO = "1"
+NODE_REPL_ENABLE_AUDIO = "1"
+SKY_AUDIO_MODEL_ALLOWLIST = '["gpt-6.3-astra"]'
 
 [mcp_servers.computer-use]
 command = "./Codex Computer Use.app/Contents/SharedSupport/SkyComputerUseClient.app/Contents/MacOS/SkyComputerUseClient"
@@ -115,8 +118,13 @@ enabled = false
 [shell_environment_policy.set]
 NODE_REPL_TRUSTED_BROWSER_CLIENT_SHA256S = "9230e2bd8b24b7ac7a0ba6774c64bf0d78ecdabbdd91d0ed627b02a587bae2df"
 
+[hooks.state]
+
 [hooks.state."browser@openai-bundled:plugin.json#hooks[0]:stop:0:0"]
 trusted_hash = "sha256:317a07045dfc95aef2e80c55428a2f817e2768be867e3b1ef29a73da8636ae7f"
+
+[hooks.state."/Users/chrono/.codex/hooks.json:session_start:0:0"]
+trusted_hash = "sha256:949317e59d8c6275facf9417b49e49705f3a5045eeb54b51c2fc4c837bbbfae2"
 
 [apps.asdk_app_sites_7e9112d74e5c81919775353498aab0d9]
 enabled = false
@@ -214,4 +222,13 @@ trust_level = "trusted"
 [projects."/Users/chrono/Documents/Codex/2026-09-24/computer"]
 trust_level = "trusted"
 [projects."/Users/chrono/Documents/Codex/2026-09-24/new-chat"]
+trust_level = "trusted"
+
+[projects."/Users/chrono/Dev/vectorzero"]
+trust_level = "trusted"
+
+[projects."/Users/chrono/Dev/talesofsylveon"]
+trust_level = "trusted"
+
+[projects."/Users/chrono/Dev/handcoded"]
 trust_level = "trusted"

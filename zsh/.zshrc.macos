@@ -13,6 +13,10 @@ plugins=(
   zsh-syntax-highlighting
 )
 
+rex_cli_dir="/Applications/Rex.app/Contents/Helpers/Rex Server.rex/Contents/MacOS"
+[[ -x "$rex_cli_dir/rex" ]] && path+=("$rex_cli_dir")
+unset rex_cli_dir
+
 source "$HOME/.zshrc.common"
 
 alias ls='ls --color=auto'
